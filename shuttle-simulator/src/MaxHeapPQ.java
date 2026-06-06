@@ -1,9 +1,5 @@
 //----------------------------------------------------
 // Title: MaxHeapPQ class
-// Author: Zeineddin zidan
-// ID: 99621968516
-// Section: 1
-// Assignment: 4
 // Description: Binary heap max-priority queue for waiting shuttles.
 //----------------------------------------------------
 import java.util.ArrayList;
