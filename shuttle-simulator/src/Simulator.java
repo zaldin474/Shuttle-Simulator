@@ -1,9 +1,5 @@
 //----------------------------------------------------
 // Title: Simulator Class
-// Author:Zeineddin zidan	
-// ID: 99621968516
-// Section: 1
-// Assignment: 4
 // Description: This class simulates EV shuttle charging
 //              using a max-heap-based priority queue.
 //              It determines the minimum number of chargers
