@@ -1,9 +1,5 @@
 //----------------------------------------------------
 // Title: Shuttle class
-// Author: Zeineddin zidan
-// ID: 99621968516
-// Section: 1
-// Assignment: 4
 // Description: This class represents a shuttle object.
 //----------------------------------------------------
 public class Shuttle implements Comparable<Shuttle> {
